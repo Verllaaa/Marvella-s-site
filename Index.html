@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marvella Broni | Home</title>
+  <meta name="description" content="Personal website of Marvella Broni, a biomedical engineering student at KNUST.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=DM+Serif+Display&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home">Marvella Broni</a>
+  <button id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#about">About me</a>
+    <button id="theme-toggle" type="button">Dark mode</button>
+  </nav>
+</header>
+<main>
+<!-- PAGE 1: HOME -->
+<div class="page" id="page-home">
+  <section id="home" class="hero">
+    <div class="avatar" aria-hidden="true">MB</div>
+    <h1>Hi, I'm Marvella Broni</h1>
+    <p class="lead">A first year biomedical engineering student at Kwame Nkrumah University of Science and Technology.</p>
+    <a class="btn" href="#about">More about me</a>
+  </section>
+
+  <section class="wrap">
+    <h2>Quick facts</h2>
+    <div class="grid">
+      <article class="card"><h3>Programme</h3><p>Biomedical Engineering</p></article>
+      <article class="card"><h3>Level</h3><p>Year 1</p></article>
+      <article class="card"><h3>University</h3><p>Kwame Nkrumah University of Science and Technology</p></article>
+      <article class="card"><h3>Family</h3><p>Daughter of Mr and Mrs Broni, with two siblings</p></article>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>What I enjoy</h2>
+    <ul class="tags">
+      <li>Food</li><li>Reading</li><li>Singing</li><li>Designing</li>
+    </ul>
+  </section>
+</div>
+
+<!-- PAGE 2: ABOUT ME -->
+<div class="page" id="page-about" hidden>
+  <section id="about" class="page-top">
+    <h1>About me</h1>
+    <p>A little about who I am and what I like.</p>
+  </section>
+
+  <section class="wrap">
+    <h2>My story so far</h2>
+    <p>My name is Marvella Broni. I am studying Biomedical Engineering at Kwame Nkrumah University of Science and Technology and I am currently in Year 1. I come from a family of five: my parents, Mr and Mrs Broni, and my two siblings.</p>
+  </section>
+
+  <section class="wrap">
+    <h2>Likes and dislikes</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter likes and dislikes">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="like">Likes</button>
+      <button class="chip" data-filter="dislike">Dislikes</button>
+    </div>
+    <ul class="list" id="list">
+      <li data-type="like"><span class="mark">Like</span> Food</li>
+      <li data-type="like"><span class="mark">Like</span> Reading</li>
+      <li data-type="like"><span class="mark">Like</span> Singing</li>
+      <li data-type="like"><span class="mark">Like</span> Designing</li>
+      <li data-type="dislike"><span class="mark no">Dislike</span> Stressful events and situations</li>
+      <li data-type="dislike"><span class="mark no">Dislike</span> Unreasonable arguments</li>
+    </ul>
+  </section>
+
+  <section class="wrap narrow">
+    <h2>Say hello</h2>
+    <form id="contact-form" novalidate>
+      <label for="name">Your name</label>
+      <input id="name" type="text" autocomplete="name" required>
+      <p class="error" id="name-error" role="alert"></p>
+
+      <label for="email">Your email</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <p class="error" id="email-error" role="alert"></p>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" required></textarea>
+      <p class="error" id="message-error" role="alert"></p>
+
+      <button class="btn" type="submit">Send</button>
+      <p id="form-status" role="status"></p>
+    </form>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <p>Marvella Broni &middot; Biomedical Engineering &middot; KNUST</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
